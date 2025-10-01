@@ -27,6 +27,6 @@
 
 ### 📫 Connect with Me
 
-- 💼 LinkedIn: *[Insert your LinkedIn URL]*  
-- 📧 Email: *[Insert your email]*  
+- 💼 LinkedIn: *[https://www.linkedin.com/in/sudeep-vishwakarma/]*  
+- 📧 Email: *[sudeepkelodiya@gmail.com]*  
 - 🔗 Portfolio/GitHub Projects: [github.com/sudeepvishwkarma](https://github.com/sudeepvishwkarma)
